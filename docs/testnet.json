@@ -1,0 +1,24 @@
+{
+  "network": "testnet",
+  "deployer": "GAIHJBRIRLM5P4HF2B22WDX5CFOGTP23RJRYFU2XC6RI2FAJPACAXXPT",
+  "contracts": {
+    "vault-vuln": {
+      "contract_id": "CA6SRP7QIEWXJDHJNWATEMXHFD5W2IB5R3GRSF3GJHPILDQDZ2TSRA45",
+      "wasm_sha256": "59b6e00d7a2fff6110d0fba287142390699a030b2c3f64b4d889aac7be387361",
+      "upload_tx": "2d4672074f1cd6adc0dc98fad145337ffd165f9fd3e23b96858195781e67d4ad",
+      "create_tx": "5dc6e716828943e33d8a4961368b64884025cc36dc2a89b7bb5b16d0e3ab00d0",
+      "initialize_tx": "28c3a0b5a586bcc889841be137b580bb04051f3deb0f27bd93497c5904be2369",
+      "deposit_tx": "02a0866931012e026054c0b8202d14c3e4aa8ef31dd99ac039d06d34bda9c3cd",
+      "spend_tx": "49f8a11a0ac71a6efd11d599c98a25b76abf465a2508e34ccfe1a3286b1c6b5f"
+    },
+    "vault-fixed": {
+      "contract_id": "CAIONUIVOQBIP2234PMS5GBPEWVSN2N5DRBM4H24KDGQ2N4SP7PZNWLD",
+      "wasm_sha256": "4bbb0e3fefde3f109ae23b2dbcf0d5c5e19deef851eb9b99bed96eb192e86b70",
+      "upload_tx": "d2b8cee6dd9da7849ba4a82901bec900d93df5bcce475d453a0281429c780ad1",
+      "create_tx": "1788e04f9eefca66d8efb72040b91e6eb3fb9167db86b6126ee1505629f1dbf0",
+      "initialize_tx": "36fb994cb48e05a5f7e051d44394bf13fe3179057566603498077dc32dc1921a",
+      "deposit_tx": "4c690fc36ffd654ceda99fd2500d0f22254b9479ca9f26ba1ec1921ab088aee9",
+      "spend_tx": "802e6784528d0de950fe7498976223a00375279eaba411a73a4f6b1a1e415439"
+    }
+  }
+}
