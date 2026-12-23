@@ -1,0 +1,23 @@
+name: Soroban Siege
+
+# Red-team CI for Soroban contracts: stateful invariant fuzzing with
+# Stellar-specific attack packs. Copy this file into your repo's
+# .github/workflows/ and point the check step at your own harness.
+on:
+  push:
+  pull_request:
+
+jobs:
+  siege:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: dtolnay/rust-toolchain@stable
+        with:
+          targets: wasm32v1-none
+      - name: Unit tests (core fuzzer + demo contracts)
+        run: cargo test --workspace
+      - name: Attack packs against the fixed demo vault (must pass)
+        run: cargo run --release -p siege-cli -- check --target fixed --pack all --seed 42
+      - name: Attack packs against the vulnerable demo vault (must be caught)
+        run: cargo run --release -p siege-cli -- demo --seed 42
