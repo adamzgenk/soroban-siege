@@ -24,7 +24,7 @@ network, no keys.
 ```bash
 git clone <this-repo>
 cd soroban-siege
-./scripts/demo.sh
+bash scripts/demo.sh
 ```
 
 That runs every attack pack against two demo vaults:
@@ -63,7 +63,7 @@ DEMO OK: vulnerable vault caught, fixed vault clean.
 ```
 
 Environment variables: none required. `SEED` optionally overrides the demo
-seed (`SEED=7 ./scripts/demo.sh`). No secrets, no keys, no network for the
+seed (`SEED=7 bash scripts/demo.sh`). No secrets, no keys, no network for the
 demo or the tests.
 
 Direct CLI use:
