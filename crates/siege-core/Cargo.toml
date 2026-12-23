@@ -1,0 +1,8 @@
+[package]
+name = "siege-core"
+version = "0.1.0"
+edition = "2021"
+description = "Deterministic stateful property-testing core for Soroban Siege: seeded RNG, campaigns, invariant checking, and counterexample shrinking. No external dependencies."
+license = "MIT"
+
+[dependencies]
