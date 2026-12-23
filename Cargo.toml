@@ -1,0 +1,23 @@
+[workspace]
+resolver = "2"
+members = [
+    "crates/siege-core",
+    "crates/siege-cli",
+    "contracts/vault-vuln",
+    "contracts/vault-fixed",
+]
+
+[workspace.package]
+edition = "2021"
+license = "MIT"
+# After pushing the public repo, set this to its real URL, e.g.
+repository = "https://github.com/adamzgenk/soroban-siege"
+
+[profile.release]
+opt-level = "z"
+overflow-checks = true
+debug = 0
+strip = "symbols"
+debug-assertions = false
+codegen-units = 16
+lto = "thin"
